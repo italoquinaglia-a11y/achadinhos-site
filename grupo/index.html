@@ -1,14 +1,26 @@
-<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Achadinhos da Flor | Grupo de ofertas</title>
-<meta name="description" content="Entre no grupo gratuito de ofertas para mamães no WhatsApp.">
+<meta name="description" content="Entre no grupo gratuito de ofertas de maternidade, bebê e casa no WhatsApp.">
+<link rel="stylesheet" href="../estilo.css"><link rel="icon" href="../flor.jpg">
+<style>main{padding-top:28px}h1{margin:14px 0 10px}.botao{font-size:19px;margin-top:20px}</style>
+</head><body><div class="faixa">Achadinhos de maternidade, bebê e casa todos os dias</div><main>
+<img class="foto" src="../flor.jpg" alt="Flor, do Achadinhos da Flor" width="100" height="100"><p class="marca">Achadinhos da Flor</p>
+<h1>Receba as ofertas <span>no grupo do WhatsApp</span></h1>
+<p class="sub">Roupinhas, brinquedos e itens para casa, com o link direto para comprar.</p>
+<a class="botao" id="entrar" href="https://painel.liduares.com.br/re/op/op_zkgqsg">Entrar no grupo</a>
+<p class="peq" style="margin-top:12px">Grátis. Você sai quando quiser.</p></main>
+<footer><a href="../politica-de-privacidade/">Política de Privacidade</a><small>Algumas ofertas têm link de afiliada.</small></footer>
 <script>
-var d="https://painel.liduares.com.br/re/op/op_zkgqsg"+location.search;
-location.replace(d);
-</script>
-<noscript><meta http-equiv="refresh" content="0;url=https://painel.liduares.com.br/re/op/op_zkgqsg"></noscript>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;font:18px/1.5 system-ui,sans-serif;background:#fff7f8;color:#4a2b33;padding:24px;box-sizing:border-box}a{display:inline-block;margin-top:16px;padding:16px 28px;border-radius:999px;background:#128c4b;color:#fff;font-weight:700;text-decoration:none}</style>
-</head><body><main><p>Abrindo o grupo no WhatsApp...</p><a id="b" href="https://painel.liduares.com.br/re/op/op_zkgqsg">Entrar no grupo</a></main>
-<script>document.getElementById("b").href=d;</script></body></html>
+// Cole aqui o número do pixel da conta da Dani. Vazio: a página funciona e só não mede.
+var PIXEL='';
+var b=document.getElementById('entrar'),destino=b.href+location.search,enviado=false;
+b.href=destino;
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL);fbq('track','PageView')}
+b.addEventListener('click',function(ev){
+  if(!window.fbq||enviado)return;
+  enviado=true;ev.preventDefault();
+  try{fbq('track','Lead',{content_name:'Grupo WhatsApp'})}catch(e){}
+  setTimeout(function(){location.href=destino},350);
+});
+</script></body></html>
