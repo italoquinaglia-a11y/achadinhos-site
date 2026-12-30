@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;background:oklch(.984 .008 40);color:oklch(.34 .045 15);font:400 16px/1.6 "Nunito Sans",Quicksand,sans-serif}
+a{color:oklch(.55 .14 5);font-weight:600}h1,h2{font-family:Quicksand,"Nunito Sans",sans-serif;line-height:1.25}
+.faixa{background:oklch(.55 .14 5);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:8px 16px}
+main{max-width:600px;margin:0 auto;padding:40px 20px;text-align:center}
+.foto{width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:50% 12%;box-shadow:0 4px 14px rgb(120 40 60/.18)}
+.marca{font:700 18px Quicksand,sans-serif;margin:12px 0}.selo{display:inline-block;background:oklch(.95 .025 5);color:oklch(.55 .14 5);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600}
+h1{font-size:30px;margin:18px 0 12px}h1 span{color:oklch(.62 .16 5);display:block}.sub{font-weight:600;max-width:448px;margin:0 auto 10px}.peq{font-size:14px;max-width:420px;margin:0 auto}
+ul.itens{list-style:none;display:flex;gap:18px;justify-content:center;padding:0;margin:22px 0;font-size:14px;font-weight:600}.itens li:before{content:"✓ ";color:oklch(.62 .16 5)}
+.botao{display:flex;align-items:center;justify-content:center;min-height:56px;background:oklch(.52 .14 152);color:#fff;border-radius:20px;padding:12px 16px;font-weight:700;text-decoration:none;box-shadow:0 8px 20px rgb(20 120 70/.25)}
+footer{background:oklch(.965 .02 80/.6);text-align:center;padding:16px;font-size:14px}footer small{display:block;max-width:560px;margin:8px auto 0;font-size:13px}
+.texto{text-align:left}.texto h2{font-size:18px;margin-top:28px}@media(max-width:420px){ul.itens{gap:10px;font-size:13px}}
